@@ -2,6 +2,7 @@
 
 ## Project Overview
 
+Project Members: 
 Vincent Desjardins,
 Onin Casey-Tanner, &
 Jasper Clark
