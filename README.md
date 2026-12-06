@@ -2,6 +2,10 @@
 
 ## Project Overview
 
+Vincent Desjardins
+Onin Casey-Tanner
+Jasper Clark
+
 Avalanches represent a significant natural hazard in the mountainous regions of Alberta, posing risks to transportation infrastructure, economic activity, and public safety.
 
 This project uses a **raster-based Geographic Information System (GIS) approach** to identify areas susceptible to avalanche occurrence within a selected region of the Alberta Rocky Mountains.
