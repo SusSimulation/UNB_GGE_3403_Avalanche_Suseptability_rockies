@@ -28,6 +28,29 @@ The resulting spatial analysis highlights areas where avalanche hazards may affe
 5. **Spatial Intersection:** Overlay avalanche susceptibility zones with roadway buffers to identify potentially vulnerable transportation corridors.
 6. **Final Analysis:** Identify and visualize areas of potential avalanche-related transportation risk.
 
+## Study Area
+
+![Map of the study area around Banff National Park, Canmore, and Kananaskis Country](Screenshot_2026-12-06_222254.png)
+
+*Figure 1. Study area in the Alberta Rockies, covering parts of Banff National Park and Kananaskis Country. Black outlines show the subregions, green lines show the roads, and grey shading shows the elevation model (DEM).*
+
+## ArcGIS Model
+
+![ArcGIS ModelBuilder workflow for the avalanche risk analysis](Screenshot_2026-12-06_220738.png)
+
+*Figure 2. ModelBuilder workflow used in the analysis.*
+
+| Model section | What it does |
+|---|---|
+| **Inputs and Initialization** | Loads the DEM, coverage data, and road segments, then buffers the roads and clips the DEM to that area |
+| **Line to Point** | Converts the roads to points with elevation values |
+| **Elevation Check** | Finds terrain that is higher than the nearest road |
+| **Orientation Check** | Finds slopes that face the road |
+| **Slope Checks** | Sorts slopes into general target, high, and low classes |
+| **Weather Check** | Finds areas that meet the weather criteria |
+| **Final Buffer Creation** | Combines the checks into high-risk and mid-risk zones, then buffers them |
+| **Road Assessment** | Identifies high-risk and mid-risk road sections |
+
 ## Project Files & Data
 
 The analysis was developed using **ArcGIS Pro and Python**.
