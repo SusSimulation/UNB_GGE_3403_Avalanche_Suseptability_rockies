@@ -75,6 +75,11 @@ If you would prefer to examine the actual ArcGIS Pro project rather than the Pyt
 
 ---
 
+## Data
+[Download the ArcGIS project here](PASTE-YOUR-LINK-HERE)
+
+Click Download, open the .ppkx file in ArcGIS Pro, then run the model from Toolboxes.
+
 ## Disclaimer
 
 This project is intended for educational and analytical purposes. The resulting susceptibility zones represent terrain-based indicators of potential avalanche occurrence and should not be interpreted as official avalanche forecasts or real-time hazard assessments.
