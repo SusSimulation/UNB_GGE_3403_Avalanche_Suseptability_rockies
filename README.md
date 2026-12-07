@@ -1,11 +1,8 @@
 # Alberta Avalanche Susceptibility & Transportation Risk Analysis
 
-## Project Overview
+**Project members:** Vincent Desjardins, Onin Casey-Tanner, and Jasper Clark
 
-Project Members: 
-Vincent Desjardins,
-Onin Casey-Tanner, &
-Jasper Clark
+## Project Overview
 
 Avalanches represent a significant natural hazard in the mountainous regions of Alberta, posing risks to transportation infrastructure, economic activity, and public safety.
 
@@ -22,63 +19,50 @@ The resulting spatial analysis highlights areas where avalanche hazards may affe
 - Emergency preparedness and risk mitigation
 - Identification of potentially suitable avalanche control locations
 
----
-
 ## Methodology
 
-The project follows a raster-based GIS workflow:
+1. **Data Acquisition:** Obtain elevation data (DEM) and transportation network data.
+2. **Terrain Analysis:** Derive slope angles from the DEM.
+3. **Susceptibility Classification:** Classify terrain into medium and high avalanche susceptibility zones based on slope characteristics.
+4. **Roadway Analysis:** Generate buffer zones around major transportation corridors.
+5. **Spatial Intersection:** Overlay avalanche susceptibility zones with roadway buffers to identify potentially vulnerable transportation corridors.
+6. **Final Analysis:** Identify and visualize areas of potential avalanche-related transportation risk.
 
-1. **Data Acquisition** – Obtain elevation data (DEM) and transportation network data.
-2. **Terrain Analysis** – Derive slope angles from the DEM.
-3. **Susceptibility Classification** – Classify terrain into medium and high avalanche susceptibility zones based on slope characteristics.
-4. **Roadway Analysis** – Generate buffer zones around major transportation corridors.
-5. **Spatial Intersection** – Overlay avalanche susceptibility zones with roadway buffers to identify potentially vulnerable transportation corridors.
-6. **Final Analysis** – Identify and visualize areas of potential avalanche-related transportation risk.
+## Project Files & Data
 
----
+The analysis was developed using **ArcGIS Pro and Python**.
+
+- **Python scripts:** Included in this repository.
+- **ArcGIS Pro project and data:** [Download the project package (.ppkx)](PASTE-YOUR-LINK-HERE). It is hosted on ArcGIS Online because it is too large for GitHub (about 6 GB).
+
+### How to use
+
+1. Open the link above and click **Download**.
+2. Open the `.ppkx` file in ArcGIS Pro.
+3. In the Catalog pane, open **Toolboxes** and run the model.
 
 ## Data Sources & References
 
 ### Elevation & Transportation Data
 
-- **Natural Resources Canada (NRCan)** – [Canadian Digital Elevation Model (CDEM)](https://natural-resources.canada.ca/science-data/science-research/geomatics/topographic-information/geospatial-data-services/canadian-digital-elevation-model-cdem)
-- **Alberta Transportation** – Road Network Data, available through the [Open Government Portal](https://open.alberta.ca/)
+- Natural Resources Canada (NRCan): [Canadian Digital Elevation Model (CDEM)](https://natural-resources.canada.ca/science-data/science-research/geomatics/topographic-information/geospatial-data-services/canadian-digital-elevation-model-cdem)
+- Alberta Transportation: Road Network Data, available through the [Open Government Portal](https://open.alberta.ca/)
 
 ### Avalanche Research & Terrain Classification
 
-- [Avalanche Canada – Types of Avalanches](https://avysavvy.avalanche.ca/en-ca/types-of-avalanches)
-- [PisteHors – Avalanche Slope Steepness](https://pistehors.com/backcountry/wiki/Avalanches/Slope-Steepness)
-- [Avalanche Canada – Avalanche Terrain Maps](https://avalanche.ca/)
+- Avalanche Canada: [Types of Avalanches](https://avysavvy.avalanche.ca/en-ca/types-of-avalanches)
+- Avalanche Canada: [Avalanche Terrain Maps](https://avalanche.ca/)
+- PisteHors: [Avalanche Slope Steepness](https://pistehors.com/backcountry/wiki/Avalanches/Slope-Steepness)
 
 ### Avalanche Forecast Regions
 
-- [Avalanche Canada – Forecast Polygons (GitHub)](https://github.com/avalanche-canada/forecast-polygons) – Geospatial definitions of subregions used in Canadian public avalanche forecasts.
+- Avalanche Canada: [Forecast Polygons (GitHub)](https://github.com/avalanche-canada/forecast-polygons), geospatial definitions of subregions used in Canadian public avalanche forecasts
 
 ### Rogers Pass & Avalanche Control
 
-- [Government of Canada – Operation PALACI](https://www.canada.ca/en/department-national-defence/services/operations/military-operations/current-operations/operation-palaci.html)
-- [Unofficial Networks – Canadian Military and Rogers Pass Artillery](https://unofficialnetworks.com/2026/03/25/canadian-military-rogers-pass-artillery/)
-- [Jackson Hole News & Guide – Rogers Pass Avalanche Program](https://www.jhnewsandguide.com/news/environmental/snowsheds-are-just-one-part-of-rogers-pass-extensive-avalanche-program/article_cc836cf5-f2c1-59de-bbe4-0564b91753f4.html)
-
----
-
-## Project Files & Availability
-
-The analysis was developed using **ArcGIS Pro and Python** for geospatial processing and raster analysis.
-
-I can provide either of the following upon request:
-
-- **Python Implementation:** Scripts used to perform the geospatial analysis and processing.
-- **ArcGIS Pro Project:** The original ArcGIS Pro project file (`.aprx`), including the associated GIS workspace and spatial analysis outputs.
-
-If you would prefer to examine the actual ArcGIS Pro project rather than the Python scripts, feel free to reach out.
-
----
-
-## Data
-[Download the ArcGIS project here](PASTE-YOUR-LINK-HERE)
-
-Click Download, open the .ppkx file in ArcGIS Pro, then run the model from Toolboxes.
+- Government of Canada: [Operation PALACI](https://www.canada.ca/en/department-national-defence/services/operations/military-operations/current-operations/operation-palaci.html)
+- Unofficial Networks: [Canadian Military and Rogers Pass Artillery](https://unofficialnetworks.com/2026/03/25/canadian-military-rogers-pass-artillery/)
+- Jackson Hole News & Guide: [Rogers Pass Avalanche Program](https://www.jhnewsandguide.com/news/environmental/snowsheds-are-just-one-part-of-rogers-pass-extensive-avalanche-program/article_cc836cf5-f2c1-59de-bbe4-0564b91753f4.html)
 
 ## Disclaimer
 
