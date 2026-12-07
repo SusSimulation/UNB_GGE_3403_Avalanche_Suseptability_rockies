@@ -2,6 +2,7 @@
 
 **Project members:** Vincent Desjardins, Onin Casey-Tanner, and Jasper Clark
 
+
 ## Project Overview
 
 Avalanches represent a significant natural hazard in the mountainous regions of Alberta, posing risks to transportation infrastructure, economic activity, and public safety.
