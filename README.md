@@ -31,13 +31,13 @@ The resulting spatial analysis highlights areas where avalanche hazards may affe
 
 ## Study Area
 
-![Map of the study area around Banff National Park, Canmore, and Kananaskis Country](Screenshot_2026-12-06_222254.png)
+<img width="638" height="743" alt="Screenshot 2026-12-06 222254" src="https://github.com/user-attachments/assets/0cb3136a-6fe8-4b34-a0be-44ae058843b7" />
 
 *Figure 1. Study area in the Alberta Rockies, covering parts of Banff National Park and Kananaskis Country. Black outlines show the subregions, green lines show the roads, and grey shading shows the elevation model (DEM).*
 
 ## ArcGIS Model
 
-![ArcGIS ModelBuilder workflow for the avalanche risk analysis](Screenshot_2026-12-06_220738.png)
+<img width="1269" height="744" alt="Screenshot 2026-12-06 220738" src="https://github.com/user-attachments/assets/e48afacd-1fe5-4ea0-8a4d-678391f8a3b2" />
 
 *Figure 2. ModelBuilder workflow used in the analysis.*
 
