@@ -33,8 +33,7 @@ The resulting spatial analysis highlights areas where avalanche hazards may affe
 The analysis was developed using **ArcGIS Pro and Python**.
 
 - **Python scripts:** Included in this repository.
-- **ArcGIS Pro project and data:** [Download the project package (.ppkx)]((https://unbgis.maps.arcgis.com/home/item.html?id=d5f7a8bab8ce46b097762f20bb347dfb#overview)). It is hosted on ArcGIS Online because it is too large for GitHub (about 6 GB).
-
+- **ArcGIS Pro project and data:** [Download the project package (.ppkx)](https://unbgis.maps.arcgis.com/home/item.html?id=d5f7a8bab8ce46b097762f20bb347dfb). It is hosted on ArcGIS Online because it is too large for GitHub (about 6 GB).
 ### How to use
 
 1. Open the link above and click **Download**.
