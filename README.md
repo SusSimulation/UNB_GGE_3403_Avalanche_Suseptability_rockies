@@ -55,7 +55,7 @@ The first version, a ModelBuilder workflow limited to the Alberta Rockies. It us
 
 - **Weather (snow):** U.S. National Ice Center, [IMS Daily Snow and Ice Data](https://usicecenter.gov/Products/ImsData)
 - **Alberta DEM (25 m):** [Altalis](https://www.altalis.com/map;gid=147)
-- **Canadian DEM:** Natural Resources Canada, [CDEM](https://natural-resources.canada.ca/science-data/science-research/geomatics/topographic-information/geospatial-data-services/canadian-digital-elevation-model-cdem)
+- **Canadian DEM:** Natural Resources Canada, [CDEM](https://natural-resources.canada.ca/science-data/data-analysis/geoca)
 - **Yukon DEM:** Polar Geospatial Center, [ArcticDEM](https://www.pgc.umn.edu/data/arcticdem/)
 - **Alberta roads:** Open Government Portal, [National Road Network](https://open.canada.ca/data/en/dataset/3d282116-e556-400c-9306-ca1a3cada77f/resource/ae18b505-205b-4095-9879-0f6acbf1ad0c)
 - **Regions:** Avalanche Canada, [Forecast Polygons](https://github.com/avalanche-canada/forecast-polygons)
