@@ -7,7 +7,7 @@ This is the first version of the project, a ModelBuilder workflow in ArcGIS Pro 
 | Version | Link |
 |---|---|
 | **Prototype** | [TROVE (ArcGIS Online, about 5 GB)](https://unbgis.maps.arcgis.com/home/item.html?id=d5f7a8bab8ce46b097762f20bb347dfb#overview) |
-| **Universal design (final)** | [Northern Hemisphere README](https://github.com/SusSimulation/UNB_GGE_3403_Avalanche_Suseptability_rockies) |
+| **Universal design (final)** | [Northern Hemisphere README](https://github.com/SusSimulation/Avalanche_Road_Flag_Model) |
 
 ## Study Area
 
